@@ -1367,6 +1367,14 @@
       "created_at": "2026-11-18T15:58:24Z",
       "repoId": 56797629,
       "pullRequestNo": 975
+    },
+    {
+      "name": "jakubstec",
+      "id": 67155627,
+      "comment_id": 7304419515,
+      "created_at": "2026-12-01T07:44:17Z",
+      "repoId": 56797629,
+      "pullRequestNo": 977
     }
   ]
 }
