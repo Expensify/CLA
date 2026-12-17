@@ -7303,6 +7303,14 @@
       "created_at": "2026-12-10T11:43:24Z",
       "repoId": 285902689,
       "pullRequestNo": 109579
+    },
+    {
+      "name": "gabrielvieira",
+      "id": 4401695,
+      "comment_id": 7792162016,
+      "created_at": "2026-12-17T01:52:34Z",
+      "repoId": 285902689,
+      "pullRequestNo": 109343
     }
   ]
 }
