@@ -823,6 +823,14 @@
       "created_at": "2026-12-16T19:22:48Z",
       "repoId": 309835796,
       "pullRequestNo": 915
+    },
+    {
+      "name": "retyui",
+      "id": 4661784,
+      "comment_id": 7911113949,
+      "created_at": "2026-12-21T11:52:32Z",
+      "repoId": 309835796,
+      "pullRequestNo": 919
     }
   ]
 }
